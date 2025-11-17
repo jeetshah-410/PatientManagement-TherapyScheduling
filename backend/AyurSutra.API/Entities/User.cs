@@ -1,0 +1,15 @@
+namespace AyurSutra.API.Entities
+{
+    public class User
+    {
+        public int Id { get; set; }
+        public string FullName { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string PasswordHash { get; set; } = string.Empty;
+        public string Role { get; set; } = "User";
+
+        // Navigation properties
+        public ICollection<Session> Sessions { get; set; } = new List<Session>();
+        public ICollection<ProgressRecord> ProgressRecords { get; set; } = new List<ProgressRecord>();
+    }
+}

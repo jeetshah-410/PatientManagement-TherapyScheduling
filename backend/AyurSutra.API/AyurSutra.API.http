@@ -1,0 +1,6 @@
+@AyurSutra.API_HostAddress = http://localhost:5216
+
+GET {{AyurSutra.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

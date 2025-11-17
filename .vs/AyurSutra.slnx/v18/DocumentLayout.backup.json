@@ -1,0 +1,852 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\dtos\\user\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\dtos\\user\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\dtos\\user\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\dtos\\user\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\progresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\progresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\therapycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\therapycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\data\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\data\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\ayursutra.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\ayursutra.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\dtos\\user\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\dtos\\user\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\entities\\progressrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\entities\\progressrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\entities\\metrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\entities\\metrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\mappings\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\mappings\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\progressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\progressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\interfaces\\iprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\interfaces\\iprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\progressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\progressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\interfaces\\iprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\interfaces\\iprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\interfaces\\itherapyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\interfaces\\itherapyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\therapyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\therapyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\therapyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\therapyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\services\\interfaces\\itherapyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\services\\interfaces\\itherapyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\entities\\therapy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\entities\\therapy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251114090600_AyurSutraDomainSetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\AyurSutra.API\\Migrations\\20251114090600_AyurSutraDomainSetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\ayursutra.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\ayursutra.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\migrations\\20251112191116_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\migrations\\20251112191116_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|d:\\softwareengineering\\ayursutra\\ayursutra\\backend\\ayursutra.api\\migrations\\20251114090821_ayursutradomainsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE42F89E-C224-6487-0DE6-860F4B40251C}|backend\\AyurSutra.API\\AyurSutra.API.csproj|solutionrelative:backend\\ayursutra.api\\migrations\\20251114090821_ayursutradomainsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\User\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\DTOs\\User\\CreateUserDto.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\User\\CreateUserDto.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\DTOs\\User\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:10:07.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:37:51.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:38:21.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\User\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\DTOs\\User\\UpdateUserDto.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\User\\UpdateUserDto.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\DTOs\\User\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:10:18.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:38:44.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\appsettings.json",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\appsettings.json",
+              "RelativeToolTip": "backend\\AyurSutra.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T18:00:26.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T18:00:33.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Program.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Program.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Program.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAYwJYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:49:45.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:40:56.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwDkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:55:28.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProgressController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\ProgressController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\ProgressController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\ProgressController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\ProgressController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:50:53.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\SessionController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\SessionController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\SessionController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\SessionController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywBsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:43:45.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TherapyController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\TherapyController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\TherapyController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\TherapyController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\TherapyController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAywBoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:27:45.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDtoValidator.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Validators\\LoginDtoValidator.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Validators\\LoginDtoValidator.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Validators\\LoginDtoValidator.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Validators\\LoginDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:15:16.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Validators\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Validators\\RegisterDtoValidator.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Validators\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Validators\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:14:03.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:00:19.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Entities\\User.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\User.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:08:02.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Data\\Seed\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Data\\Seed\\DbSeeder.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Data\\Seed\\DbSeeder.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Data\\Seed\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:46:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:02:59.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\WeatherForecast.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\WeatherForecast.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:48:33.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AyurSutra.API.csproj",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\AyurSutra.API.csproj",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\AyurSutra.API.csproj",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\AyurSutra.API.csproj",
+              "RelativeToolTip": "backend\\AyurSutra.API\\AyurSutra.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T18:58:41.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\AuthService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAywFoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:40:15.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:39:49.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\User\\UserDto.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\DTOs\\User\\UserDto.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\DTOs\\User\\UserDto.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\DTOs\\User\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:09:50.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProgressRecord.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\ProgressRecord.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Entities\\ProgressRecord.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\ProgressRecord.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Entities\\ProgressRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:50:32.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Entities\\Notification.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Notification.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:44.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\UserService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\UserService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\UserService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAABSwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:54:07.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:54:14.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Metrics.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Metrics.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Entities\\Metrics.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Metrics.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Entities\\Metrics.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:53:45.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Mappings\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Mappings\\AutoMapperProfile.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Mappings\\AutoMapperProfile.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Mappings\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABSwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:12:46.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProgressService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\ProgressService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\ProgressService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\ProgressService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\ProgressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:50:40.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IProgressService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\IProgressService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\Interfaces\\IProgressService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\IProgressService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\Interfaces\\IProgressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:50:28.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProgressRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\ProgressRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\ProgressRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\ProgressRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\ProgressRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:50:10.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IProgressRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\IProgressRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\Interfaces\\IProgressRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\IProgressRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\Interfaces\\IProgressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:49:57.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TherapyRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\TherapyRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\TherapyRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\TherapyRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\TherapyRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwCMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:22:57.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ISessionService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\ISessionService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\Interfaces\\ISessionService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\ISessionService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\Interfaces\\ISessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:42:20.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Session.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Entities\\Session.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Session.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Entities\\Session.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA4wAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:47:18.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:41:47.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ITherapyRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\ITherapyRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\Interfaces\\ITherapyRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\ITherapyRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\Interfaces\\ITherapyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:22:32.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:20:54.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SessionRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\SessionRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\SessionRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\SessionRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\SessionRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:42:05.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:48:43.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\SessionService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\SessionService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\SessionService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA4wCMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:42:36.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TherapyService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\TherapyService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\TherapyService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\TherapyService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\TherapyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:26:34.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ITherapyService.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\ITherapyService.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Services\\Interfaces\\ITherapyService.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Services\\Interfaces\\ITherapyService.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Services\\Interfaces\\ITherapyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:26:02.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwBwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:21:07.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20251114090821_AyurSutraDomainSetup.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251114090821_AyurSutraDomainSetup.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Migrations\\20251114090821_AyurSutraDomainSetup.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251114090821_AyurSutraDomainSetup.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Migrations\\20251114090821_AyurSutraDomainSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:08:21.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251114090600_AyurSutraDomainSetup.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251114090600_AyurSutraDomainSetup.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Migrations\\20251114090600_AyurSutraDomainSetup.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251114090600_AyurSutraDomainSetup.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Migrations\\20251114090600_AyurSutraDomainSetup.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:06:00.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Therapy.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Therapy.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Entities\\Therapy.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Entities\\Therapy.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Entities\\Therapy.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:46:00.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "HelloController.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\HelloController.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Controllers\\HelloController.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Controllers\\HelloController.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Controllers\\HelloController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:20:23.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20251112191116_InitialCreate.cs",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251112191116_InitialCreate.cs",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\Migrations\\20251112191116_InitialCreate.cs",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\Migrations\\20251112191116_InitialCreate.cs",
+              "RelativeToolTip": "backend\\AyurSutra.API\\Migrations\\20251112191116_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:11:16.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AyurSutra.API.http",
+              "DocumentMoniker": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\AyurSutra.API.http",
+              "RelativeDocumentMoniker": "backend\\AyurSutra.API\\AyurSutra.API.http",
+              "ToolTip": "D:\\SoftwareEngineering\\AyurSutra\\AyurSutra\\backend\\AyurSutra.API\\AyurSutra.API.http",
+              "RelativeToolTip": "backend\\AyurSutra.API\\AyurSutra.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-12T18:11:39.902Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
